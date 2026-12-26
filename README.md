@@ -1,3 +1,5 @@
+![glimmer](icon.png)
+
 # Muse Glimmer Docker runtime
 
 Standalone container for running [Muse Glimmer 1.5 30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF)
